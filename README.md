@@ -1,37 +1,45 @@
 
-<!-- =========================================================
-     BHARATHI SAHANA M. - GITHUB PROFILE README
-     Repository: bharathisahana135
-========================================================== -->
+<!-- =====================================================
+     BHARATHI SAHANA M. | GITHUB PROFILE README
+     Theme: White 🤍 Lavender 💜 Silver ✨
+     GitHub: bharathisahana135
+====================================================== -->
 
 <div align="center">
 
 <!-- HEADER BANNER -->
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Pink Profile Banner"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:9575CD,50:B39DDB,100:EDE7F6&height=230&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:EDE7F6,100:B39DDB&height=230&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=5E477F&animation=fadeIn&fontAlignY=35"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9575CD,50:B39DDB,100:EDE7F6&height=230&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Profile Banner"/>
 </picture>
-
-# Hey there, I'm Bharathi Sahana M. 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Python+%7C+Pandas+%7C+Excel;Dashboard+%26+Data+Visualization;Turning+Data+Into+Insights;Always+Learning+%26+Growing" alt="Typing Animation"/>
-
-### 📊 Aspiring Data Analyst | Python | Excel | Data Visualization
-
-*Passionate about analyzing data, creating meaningful dashboards, and solving real-world problems.*
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=bharathisahana135&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+# Hey there, I'm Bharathi Sahana M. 🤍
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=B39DDB&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst+%F0%9F%A4%8D;Python+%7C+Pandas+%7C+Excel+%E2%9C%A8;Dashboard+%26+Data+Visualization;Turning+Data+Into+Insights+%F0%9F%92%9C;Always+Learning+%26+Growing" alt="Typing Animation"/>
+
+### ✨ Aspiring Data Analyst | Python | Excel | Data Visualization
+
+*Exploring data, discovering insights, and transforming ideas into meaningful solutions.*
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=bharathisahana135&label=PROFILE+VIEWS&color=B39DDB&style=for-the-badge" alt="Profile Views"/>
 
 <a href="https://github.com/bharathisahana135?tab=followers">
-<img src="https://img.shields.io/github/followers/bharathisahana135?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=EF93C4" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/bharathisahana135?label=Followers&style=for-the-badge&color=EDE7F6&labelColor=9575CD" alt="Followers"/>
 </a>
 
 <a href="https://github.com/bharathisahana135?tab=repositories">
-<img src="https://img.shields.io/github/stars/bharathisahana135?affiliations=OWNER&style=for-the-badge&color=FF69B4&labelColor=EF93C4&label=Stars" alt="GitHub Stars"/>
+<img src="https://img.shields.io/github/stars/bharathisahana135?affiliations=OWNER&style=for-the-badge&color=D1C4E9&labelColor=9575CD&label=Stars" alt="Stars"/>
 </a>
+
+<br/>
+
+**♡ Learning • Creating • Analyzing • Growing ♡**
 
 </div>
 
@@ -39,29 +47,37 @@
 
 <!-- ABOUT ME -->
 
-## 💗 About Me
+## 🤍 About Me ✨
 
 <table>
 <tr>
 <td width="65%" valign="middle">
 
-Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst who enjoys working with data and technology.
+Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst passionate about working with data and technology.
 
 - 🎓 Interested in Data Analytics and Technology.
-- 📊 Aspiring to become a Data Analyst.
+- 📊 Aspiring to become a skilled Data Analyst.
 - 🐍 Learning Python and Pandas for data analysis.
-- 📑 Experienced in data cleaning using Microsoft Excel.
+- 📑 Working with Microsoft Excel for data cleaning and analysis.
 - 📈 Created interactive dashboards using IBM Cognos Analytics.
 - 💻 Developed web applications and real-world projects.
-- 🌱 Continuously learning new tools and technologies.
-- 🎯 Focused on transforming raw data into meaningful insights.
+- 🔍 Interested in discovering patterns and insights from data.
+- 🌱 Always learning new tools and technologies.
+- 🎯 My goal is to transform raw data into meaningful business insights.
 
-**My Career Goal:** To become a skilled Data Analyst and help businesses make data-driven decisions.
+<br/>
+
+**"Every dataset has a story. I'm here to discover it." 🤍**
 
 </td>
+
 <td width="35%" align="center" valign="middle">
 
 <img src="https://cdn-icons-png.flaticon.com/512/4149/4149678.png" width="210" alt="Data Analytics Illustration"/>
+
+<br/>
+
+✨ 📊 🤍
 
 </td>
 </tr>
@@ -71,15 +87,15 @@ Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst who enjoys working w
 
 <!-- TECH STACK -->
 
-## 🛠️ Technical Skills
+## 💜 Technical Skills & Tools
 
 <div align="center">
 
-### Programming Languages
+### ✨ Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,java,c,js&theme=light" alt="Programming Languages"/>
 
-### Data Analytics & Visualization
+### 📊 Data Analytics & Visualization
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -88,15 +104,15 @@ Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst who enjoys working w
 <img src="https://img.shields.io/badge/IBM_Cognos-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
 
-### Web Development
+### 🌐 Web Development
 
 <img src="https://skillicons.dev/icons?i=html,css,javascript,flask&theme=light" alt="Web Development"/>
 
-### Database
+### 🗄️ Database
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb&theme=light" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb&theme=light" alt="Database"/>
 
-### Tools & Platforms
+### ⚙️ Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=light" alt="Tools"/>
 
@@ -106,20 +122,20 @@ Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst who enjoys working w
 
 <!-- PROJECTS -->
 
-## 🚀 My Projects
+## 🚀 My Projects 🤍
 
 ### 📊 Data Analytics Projects
 
 <table>
 <tr>
-<th>Project</th>
+<th>Project Name</th>
 <th>Description</th>
-<th>Technologies</th>
+<th>Tools</th>
 </tr>
 
 <tr>
 <td><b>Retail Sales Data Analysis</b></td>
-<td>Cleaned and analyzed retail sales data to calculate sales metrics, identify trends, and discover top-performing products.</td>
+<td>Cleaned and analyzed retail sales data to calculate key metrics, identify sales trends, and discover top-performing products.</td>
 <td>Python, Pandas</td>
 </tr>
 
@@ -134,15 +150,18 @@ Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst who enjoys working w
 <td>Created interactive reports, dashboards, and visualizations to analyze employee attrition, resource utilization, and performance.</td>
 <td>IBM Cognos Analytics</td>
 </tr>
+
 </table>
+
+<br/>
 
 ### 💻 Web Development & Application Projects
 
 <table>
 <tr>
-<th>Project</th>
+<th>Project Name</th>
 <th>Description</th>
-<th>Technologies</th>
+<th>Tools</th>
 </tr>
 
 <tr>
@@ -154,43 +173,44 @@ Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst who enjoys working w
 <tr>
 <td><b>Switsip Tracker</b></td>
 <td>Developed a tracking application to manage and monitor information.</td>
-<td>Update with actual project technologies</td>
+<td>Update with actual technologies</td>
 </tr>
 
 <tr>
 <td><b>Real-Time Chat Application</b></td>
 <td>Developed a real-time chat application featuring instant messaging and secure user authentication.</td>
-<td>Update with actual project technologies</td>
+<td>Update with actual technologies</td>
 </tr>
+
 </table>
 
 ---
 
-<!-- GITHUB STATISTICS -->
+<!-- GITHUB STATS -->
 
-## 📊 GitHub Statistics
+## 📈 GitHub Statistics ✨
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bharathisahana135&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=888888&bg_color=00000000&include_all_commits=true" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bharathisahana135&show_icons=true&hide_border=true&title_color=9575CD&icon_color=B39DDB&text_color=888888&bg_color=00000000&include_all_commits=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathisahana135&layout=compact&hide_border=true&title_color=EF93C4&text_color=888888&bg_color=00000000" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathisahana135&layout=compact&hide_border=true&title_color=9575CD&text_color=888888&bg_color=00000000" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=bharathisahana135&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=888888&currStreakNum=FF69B4&sideNums=EF93C4" alt="GitHub Streak"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=bharathisahana135&theme=transparent&hide_border=true&ring=9575CD&fire=B39DDB&currStreakLabel=9575CD&sideLabels=B39DDB&dates=888888&currStreakNum=9575CD&sideNums=B39DDB" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-<!-- CONTRIBUTION ACTIVITY -->
+<!-- CONTRIBUTION GRAPH -->
 
-## 📈 Contribution Activity
+## 🌷 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bharathisahana135&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true" alt="GitHub Contribution Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bharathisahana135&bg_color=00000000&color=9575CD&line=B39DDB&point=D1C4E9&area=true&area_color=EDE7F6&hide_border=true" alt="Contribution Activity Graph"/>
 
 </div>
 
@@ -198,7 +218,7 @@ Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst who enjoys working w
 
 <!-- CONTRIBUTION SNAKE -->
 
-## 🐍 Contribution Snake
+## 🐍 Contribution Snake 🤍
 
 <div align="center">
 
@@ -207,16 +227,15 @@ Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst who enjoys working w
 </div>
 
 <!--
-SNAKE ANIMATION GITHUB ACTION SETUP
+=====================================================
+GITHUB SNAKE ACTION SETUP
 
-1. Create a folder named .github
-2. Inside it create a folder named workflows
-3. Create a file named snake.yml
-4. Paste the workflow below.
+Create this file:
+.github/workflows/snake.yml
 
--->
+Paste the following workflow into that separate file.
+=====================================================
 
-<!--
 name: Generate Contribution Snake
 
 on:
@@ -249,6 +268,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
+
 -->
 
 ---
@@ -260,36 +280,38 @@ jobs:
 <div align="center">
 
 <a href="https://www.linkedin.com/in/bharathi-sahana-m-31a3622b5/">
-<img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-9575CD?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="https://github.com/bharathisahana135">
-<img src="https://img.shields.io/badge/GitHub-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-B39DDB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-D1C4E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <a href="https://x.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+<img src="https://img.shields.io/badge/X-9575CD?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
 
 <a href="https://www.instagram.com/YOUR_USERNAME/">
-<img src="https://img.shields.io/badge/Instagram-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<img src="https://img.shields.io/badge/Instagram-B39DDB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 <a href="https://www.tiktok.com/@YOUR_USERNAME">
-<img src="https://img.shields.io/badge/TikTok-FF69B4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+<img src="https://img.shields.io/badge/TikTok-D1C4E9?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
 </a>
 
 <a href="https://www.youtube.com/@YOUR_USERNAME">
-<img src="https://img.shields.io/badge/YouTube-EF93C4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+<img src="https://img.shields.io/badge/YouTube-9575CD?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 
 <br/><br/>
 
-**Let's connect, collaborate, and grow together! 💗**
+### 🤍 Let's Connect & Grow Together! ✨
+
+*Open to learning, collaboration, and new opportunities.*
 
 </div>
 
@@ -299,13 +321,24 @@ jobs:
 
 <div align="center">
 
-### 🌸 Thank You for Visiting My Profile!
+### ✨ Thank You for Visiting My Profile 🤍
 
-**Keep Learning • Keep Exploring • Keep Growing**
+**Keep Learning ♡ Keep Exploring ♡ Keep Growing**
 
 *Turning Data Into Insights, One Project at a Time.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&animation=fadeIn"/>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&duration=3000&pause=1000&color=B39DDB&center=true&vCenter=true&width=500&lines=Dream+Big+%E2%9C%A8;Stay+Curious+%F0%9F%A4%8D;Keep+Building+%F0%9F%92%9C" alt="Footer Animation"/>
+
+<p>Made with 🤍 and lots of ✨</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:9575CD,50:B39DDB,100:EDE7F6&height=140&section=footer"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:EDE7F6,100:B39DDB&height=140&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9575CD,50:B39DDB,100:EDE7F6&height=140&section=footer" alt="Lavender Footer"/>
+</picture>
 
 </div>
+
 
