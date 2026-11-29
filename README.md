@@ -1,344 +1,199 @@
 
-<!-- =====================================================
-     BHARATHI SAHANA M. | GITHUB PROFILE README
-     Theme: White 🤍 Lavender 💜 Silver ✨
-     GitHub: bharathisahana135
-====================================================== -->
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
-<!-- HEADER BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D1C4E9,50:EDE7F6,100:FFFFFF&height=180&section=header&text=Bharathi%20Sahana%20M.&fontSize=38&fontColor=9575CD&fontAlignY=38&animation=fadeIn" width="100%" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:9575CD,50:B39DDB,100:EDE7F6&height=230&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:EDE7F6,100:B39DDB&height=230&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=5E477F&animation=fadeIn&fontAlignY=35"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9575CD,50:B39DDB,100:EDE7F6&height=230&section=header&text=Bharathi%20Sahana%20M.&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Profile Banner"/>
-</picture>
+<h3>Aspiring Data Analyst | Python | Excel | Data Visualization</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=22&duration=3000&pause=1000&color=9575CD&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile+%F0%9F%A4%8D;Aspiring+Data+Analyst+%E2%9C%A8;Learning+and+Building+Every+Day;Turning+Data+into+Insights+%F0%9F%92%9C" />
 
 <br/>
 
-# Hey there, I'm Bharathi Sahana M. 🤍
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=B39DDB&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst+%F0%9F%A4%8D;Python+%7C+Pandas+%7C+Excel+%E2%9C%A8;Dashboard+%26+Data+Visualization;Turning+Data+Into+Insights+%F0%9F%92%9C;Always+Learning+%26+Growing" alt="Typing Animation"/>
-
-### ✨ Aspiring Data Analyst | Python | Excel | Data Visualization
-
-*Exploring data, discovering insights, and transforming ideas into meaningful solutions.*
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=bharathisahana135&label=PROFILE+VIEWS&color=B39DDB&style=for-the-badge" alt="Profile Views"/>
-
-<a href="https://github.com/bharathisahana135?tab=followers">
-<img src="https://img.shields.io/github/followers/bharathisahana135?label=Followers&style=for-the-badge&color=EDE7F6&labelColor=9575CD" alt="Followers"/>
-</a>
-
-<a href="https://github.com/bharathisahana135?tab=repositories">
-<img src="https://img.shields.io/github/stars/bharathisahana135?affiliations=OWNER&style=for-the-badge&color=D1C4E9&labelColor=9575CD&label=Stars" alt="Stars"/>
-</a>
-
-<br/>
-
-**♡ Learning • Creating • Analyzing • Growing ♡**
+<img src="https://komarev.com/ghpvc/?username=bharathisahana135&label=Profile%20Views&color=B39DDB&style=flat" />
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+## 🤍 About Me
 
-## 🤍 About Me ✨
+<img align="right" alt="Coding" width="230" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/>
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+- 👩‍💻 Hi, I'm **Bharathi Sahana M.**
+- 📊 Aspiring **Data Analyst**
+- 🌱 Learning Python, Excel, and data visualization.
+- 📈 Interested in data analysis and business insights.
+- 💡 Passionate about turning raw data into meaningful insights.
+- ✨ Enjoy learning new technologies and building practical projects.
 
-Hello! I'm **Bharathi Sahana M.**, an aspiring Data Analyst passionate about working with data and technology.
-
-- 🎓 Interested in Data Analytics and Technology.
-- 📊 Aspiring to become a skilled Data Analyst.
-- 🐍 Learning Python and Pandas for data analysis.
-- 📑 Working with Microsoft Excel for data cleaning and analysis.
-- 📈 Created interactive dashboards using IBM Cognos Analytics.
-- 💻 Developed web applications and real-world projects.
-- 🔍 Interested in discovering patterns and insights from data.
-- 🌱 Always learning new tools and technologies.
-- 🎯 My goal is to transform raw data into meaningful business insights.
-
-<br/>
-
-**"Every dataset has a story. I'm here to discover it." 🤍**
-
-</td>
-
-<td width="35%" align="center" valign="middle">
-
-<img src="https://cdn-icons-png.flaticon.com/512/4149/4149678.png" width="210" alt="Data Analytics Illustration"/>
-
-<br/>
-
-✨ 📊 🤍
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
-<!-- TECH STACK -->
+## 💜 Technical Skills
 
-## 💜 Technical Skills & Tools
+### Programming Languages
 
-<div align="center">
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,js" />
+</p>
 
-### ✨ Programming Languages
+### Data Analytics & Visualization
 
-<img src="https://skillicons.dev/icons?i=python,java,c,js&theme=light" alt="Programming Languages"/>
-
-### 📊 Data Analytics & Visualization
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<p>
+<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/IBM_Cognos-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/IBM%20Cognos-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
+</p>
 
-### 🌐 Web Development
+### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,flask&theme=light" alt="Web Development"/>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,flask,sqlite,mysql" />
+</p>
 
-### 🗄️ Database
+### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb&theme=light" alt="Database"/>
-
-### ⚙️ Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=light" alt="Tools"/>
-
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
+</p>
 
 ---
 
-<!-- PROJECTS -->
-
-## 🚀 My Projects 🤍
+## ✨ My Projects
 
 ### 📊 Data Analytics Projects
 
-<table>
-<tr>
-<th>Project Name</th>
-<th>Description</th>
-<th>Tools</th>
-</tr>
+**1. Retail Sales Data Analysis**
 
-<tr>
-<td><b>Retail Sales Data Analysis</b></td>
-<td>Cleaned and analyzed retail sales data to calculate key metrics, identify sales trends, and discover top-performing products.</td>
-<td>Python, Pandas</td>
-</tr>
+- Cleaned and analyzed retail sales data.
+- Calculated total sales, average order value, and top-performing products.
+- Identified sales trends and business insights.
 
-<tr>
-<td><b>E-commerce Sales Analysis</b></td>
-<td>Analyzed e-commerce sales data to understand product performance, sales patterns, and business insights.</td>
-<td>Microsoft Excel</td>
-</tr>
+**Technologies:** Python, Pandas
 
-<tr>
-<td><b>CodeVision Dashboard</b></td>
-<td>Created interactive reports, dashboards, and visualizations to analyze employee attrition, resource utilization, and performance.</td>
-<td>IBM Cognos Analytics</td>
-</tr>
+**2. E-commerce Sales Analysis**
 
-</table>
+- Cleaned and organized e-commerce sales data using Excel.
+- Analyzed sales performance and product categories.
+- Created summaries to identify useful business insights.
 
-<br/>
+**Technologies:** Microsoft Excel
 
-### 💻 Web Development & Application Projects
+**3. CodeVision Dashboard**
 
-<table>
-<tr>
-<th>Project Name</th>
-<th>Description</th>
-<th>Tools</th>
-</tr>
+- Developed interactive reports, dashboards, and stories.
+- Analyzed employee attrition, resource utilization, and performance.
+- Created visualizations and KPIs to support business decisions.
 
-<tr>
-<td><b>APEXHIRE – Offline Placement Exam Registration & Admit Card Management System</b></td>
-<td>Developed a placement examination registration system with student management, exam enrollment, and admit card generation.</td>
-<td>Python, Flask, SQLite, HTML, CSS, JavaScript</td>
-</tr>
-
-<tr>
-<td><b>Switsip Tracker</b></td>
-<td>Developed a tracking application to manage and monitor information.</td>
-<td>Update with actual technologies</td>
-</tr>
-
-<tr>
-<td><b>Real-Time Chat Application</b></td>
-<td>Developed a real-time chat application featuring instant messaging and secure user authentication.</td>
-<td>Update with actual technologies</td>
-</tr>
-
-</table>
+**Technologies:** IBM Cognos Analytics
 
 ---
 
-<!-- GITHUB STATS -->
+### 💻 Web Development Projects
 
-## 📈 GitHub Statistics ✨
+**4. APEXHIRE – Offline Placement Exam Registration & Admit Card Management System**
+
+- Developed an offline placement exam registration system.
+- Implemented student details management and admit card generation.
+- Created a web-based interface for managing placement examination activities.
+
+**Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript
+
+**5. Real-Time Chat Application**
+
+- Developed a full-stack real-time chat application.
+- Implemented JWT-based secure authentication.
+- Added instant messaging, one-to-one and group chats, online status, typing indicators, and media sharing.
+
+**Technologies:** React, Node.js, Express.js, Socket.IO, JWT
+
+**6. Switsip Tracker**
+
+- Developed a project focused on tracking and managing information through a web-based application.
+
+**Technologies:** Add your actual project technologies here.
+
+---
+
+### ☁️ Salesforce Project
+
+**7. Salesforce Configuration and Automation Project**
+
+- Implemented custom objects, fields, Apex classes, test classes, permission sets, and tabs using Salesforce DX source format.
+- Documented Agentforce and Prompt Builder setup specifications.
+- Included Lightning App Builder, Flow Builder, profiles, roles, sharing rules, reports, and dashboards.
+- Documented Developer Org configurations in the `docs/` folder instead of creating unsupported deployment metadata.
+
+**Technologies:** Salesforce, Salesforce DX, Apex, Agentforce, Prompt Builder, Flow Builder
+
+---
+
+## 📈 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bharathisahana135&show_icons=true&hide_border=true&title_color=9575CD&icon_color=B39DDB&text_color=888888&bg_color=00000000&include_all_commits=true" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bharathisahana135&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=9575CD&text_color=6B6575&icon_color=B39DDB&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathisahana135&layout=compact&hide_border=true&title_color=9575CD&text_color=888888&bg_color=00000000" alt="Top Languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathisahana135&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=9575CD&text_color=6B6575" />
 
-<br/><br/>
+<br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=bharathisahana135&theme=transparent&hide_border=true&ring=9575CD&fire=B39DDB&currStreakLabel=9575CD&sideLabels=B39DDB&dates=888888&currStreakNum=9575CD&sideNums=B39DDB" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=bharathisahana135&hide_border=true&background=FFFFFF&ring=9575CD&fire=B39DDB&currStreakLabel=9575CD&sideLabels=6B6575&currStreakNum=6B6575&sideNums=6B6575&dates=9E9E9E" />
 
 </div>
 
 ---
-
-<!-- CONTRIBUTION GRAPH -->
 
 ## 🌷 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bharathisahana135&bg_color=00000000&color=9575CD&line=B39DDB&point=D1C4E9&area=true&area_color=EDE7F6&hide_border=true" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bharathisahana135&bg_color=FFFFFF&color=9575CD&line=B39DDB&point=9575CD&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-<!-- CONTRIBUTION SNAKE -->
-
-## 🐍 Contribution Snake 🤍
+## 🤍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bharathisahana135/bharathisahana135/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/bharathisahana135/bharathisahana135/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
-<!--
-=====================================================
-GITHUB SNAKE ACTION SETUP
-
-Create this file:
-.github/workflows/snake.yml
-
-Paste the following workflow into that separate file.
-=====================================================
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy Snake
-        uses: peaceiris/actions-gh-pages@v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
-
--->
-
 ---
-
-<!-- CONNECT -->
 
 ## 💌 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/bharathi-sahana-m-31a3622b5/">
-<img src="https://img.shields.io/badge/LinkedIn-9575CD?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-EDE7F6?style=for-the-badge&logo=linkedin&logoColor=9575CD"/>
 </a>
 
 <a href="https://github.com/bharathisahana135">
-<img src="https://img.shields.io/badge/GitHub-B39DDB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-EDE7F6?style=for-the-badge&logo=github&logoColor=9575CD"/>
 </a>
-
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Email-D1C4E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<a href="https://x.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/X-9575CD?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-
-<a href="https://www.instagram.com/YOUR_USERNAME/">
-<img src="https://img.shields.io/badge/Instagram-B39DDB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://www.tiktok.com/@YOUR_USERNAME">
-<img src="https://img.shields.io/badge/TikTok-D1C4E9?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-
-<a href="https://www.youtube.com/@YOUR_USERNAME">
-<img src="https://img.shields.io/badge/YouTube-9575CD?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-
-<br/><br/>
-
-### 🤍 Let's Connect & Grow Together! ✨
-
-*Open to learning, collaboration, and new opportunities.*
 
 </div>
 
 ---
 
-<!-- FOOTER -->
-
 <div align="center">
 
-### ✨ Thank You for Visiting My Profile 🤍
+### Thank You for Visiting My Profile! 🤍
 
-**Keep Learning ♡ Keep Exploring ♡ Keep Growing**
+**Learning • Building • Growing • Analyzing** ✨
 
-*Turning Data Into Insights, One Project at a Time.*
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&duration=3000&pause=1000&color=B39DDB&center=true&vCenter=true&width=500&lines=Dream+Big+%E2%9C%A8;Stay+Curious+%F0%9F%A4%8D;Keep+Building+%F0%9F%92%9C" alt="Footer Animation"/>
-
-<p>Made with 🤍 and lots of ✨</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:9575CD,50:B39DDB,100:EDE7F6&height=140&section=footer"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:EDE7F6,100:B39DDB&height=140&section=footer"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9575CD,50:B39DDB,100:EDE7F6&height=140&section=footer" alt="Lavender Footer"/>
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:EDE7F6,100:D1C4E9&height=120&section=footer" width="100%" />
 
 </div>
+
 
 
